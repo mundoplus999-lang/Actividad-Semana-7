@@ -1,0 +1,1 @@
+Cuando consulté la ruta GET /reportes, el sistema mostró la lista de reportes que habían sido registrados anteriormente con la ruta POST. Cada reporte aparece con un id, un tipo y una descripción. Esto permite ver toda la información almacenada en el array mientras el servidor está funcionando.
